@@ -4,7 +4,7 @@
  "market": "KOSPI",
  "price_through": "2026-09-23",
  "dividend_through": "2026-09-28",
- "us10y_through": "2026-12-03",
+ "us10y_through": "2026-12-07",
  "created_at": "2026-09-28T00:52:36+09:00",
  "updated_at": "2026-09-28T00:52:36+09:00",
  "last_attempt": "2026-09-28T00:52:36+09:00",
@@ -33,7 +33,7 @@
    ]
   }
  },
- "recomputed_at": "2026-12-04T19:55:57+09:00",
+ "recomputed_at": "2026-12-08T16:24:50+09:00",
  "summary": {
   "code": "039490",
   "name": "키움증권",
@@ -42,11 +42,11 @@
   "price_date": "2026-09-23",
   "dps": 11500.0,
   "yield": 4.3233,
-  "multiple": 0.851,
+  "multiple": 0.8629,
   "paid10": 10,
   "known10": 10,
   "paid5": 5,
-  "pct": 54.7,
+  "pct": 56.2,
   "p10": 0.422,
   "p90": 1.8779,
   "mcap": null,
